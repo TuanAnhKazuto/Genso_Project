@@ -41,6 +41,6 @@ public class GemView : MonoBehaviour
 
     public void SetSelected(bool selected)
     {
-        transform.localScale = selected ? Vector3.one * 1.12f : Vector3.one;
+        transform.localScale = selected ? Vector3.one * 0.25f : Vector3.one * 0.2f;
     }
 }

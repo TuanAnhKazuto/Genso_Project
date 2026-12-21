@@ -1,22 +1,292 @@
 fileFormatVersion: 2
-guid: ea9cdac70536acb4ab69d6d18c99319d
+guid: 8271b8c8c2d8c5e46bc8e166ace7b970
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -9134297622425778724
-    second: lg_2019_07_04_nguyen-ly-hoat-dong-cua-ngu-hanh-1_0
+      213: -4639824930569399851
+    second: newGem_Genso_0
   - first:
-      213: -3597893319352942520
-    second: lg_2019_07_04_nguyen-ly-hoat-dong-cua-ngu-hanh-1_1
+      213: -5646851736328214370
+    second: newGem_Genso_1
   - first:
-      213: 8562194996480056355
-    second: lg_2019_07_04_nguyen-ly-hoat-dong-cua-ngu-hanh-1_2
+      213: -7177709122414387727
+    second: newGem_Genso_2
   - first:
-      213: 7971880453743093382
-    second: lg_2019_07_04_nguyen-ly-hoat-dong-cua-ngu-hanh-1_3
+      213: -2803090574517238077
+    second: newGem_Genso_3
   - first:
-      213: 5251732260080691617
-    second: lg_2019_07_04_nguyen-ly-hoat-dong-cua-ngu-hanh-1_4
+      213: -1298314391801647365
+    second: newGem_Genso_4
+  - first:
+      213: 8990207897770109941
+    second: newGem_Genso_5
+  - first:
+      213: -8734506032893751545
+    second: newGem_Genso_6
+  - first:
+      213: -5694408700014037582
+    second: newGem_Genso_7
+  - first:
+      213: 532005938733355650
+    second: newGem_Genso_8
+  - first:
+      213: -7378147772121473797
+    second: newGem_Genso_9
+  - first:
+      213: -2555559271153114875
+    second: newGem_Genso_10
+  - first:
+      213: 5511995782325498176
+    second: newGem_Genso_11
+  - first:
+      213: 5519685649147215513
+    second: newGem_Genso_12
+  - first:
+      213: -8863596206479874665
+    second: newGem_Genso_13
+  - first:
+      213: 2075209431731444778
+    second: newGem_Genso_14
+  - first:
+      213: -2059184990861178638
+    second: newGem_Genso_15
+  - first:
+      213: 8400431469901552233
+    second: newGem_Genso_16
+  - first:
+      213: 4151398616035007662
+    second: newGem_Genso_17
+  - first:
+      213: -9105155325738308513
+    second: newGem_Genso_18
+  - first:
+      213: 150536581833224501
+    second: newGem_Genso_19
+  - first:
+      213: -4710540548039060966
+    second: newGem_Genso_20
+  - first:
+      213: -3266686355328113356
+    second: newGem_Genso_21
+  - first:
+      213: -695161401078555258
+    second: newGem_Genso_22
+  - first:
+      213: -5862666482934213235
+    second: newGem_Genso_23
+  - first:
+      213: -3498689272660731371
+    second: newGem_Genso_24
+  - first:
+      213: 4196893355569208989
+    second: newGem_Genso_25
+  - first:
+      213: 958054660998604847
+    second: newGem_Genso_26
+  - first:
+      213: 266187477227148121
+    second: newGem_Genso_27
+  - first:
+      213: 4066540267206925271
+    second: newGem_Genso_28
+  - first:
+      213: 4118275959741159558
+    second: newGem_Genso_29
+  - first:
+      213: -6694601682690579131
+    second: newGem_Genso_30
+  - first:
+      213: -1338678550478107079
+    second: newGem_Genso_31
+  - first:
+      213: 2892671258651350212
+    second: newGem_Genso_32
+  - first:
+      213: 1219245864799763412
+    second: newGem_Genso_33
+  - first:
+      213: -498493644333930877
+    second: newGem_Genso_34
+  - first:
+      213: -1874343988894135468
+    second: newGem_Genso_35
+  - first:
+      213: 6899812833609704157
+    second: newGem_Genso_36
+  - first:
+      213: -4691197570987755194
+    second: newGem_Genso_37
+  - first:
+      213: -1078067562131949266
+    second: newGem_Genso_38
+  - first:
+      213: -8266653979718339635
+    second: newGem_Genso_39
+  - first:
+      213: -2731641443672027980
+    second: newGem_Genso_40
+  - first:
+      213: 4334231054559765284
+    second: newGem_Genso_41
+  - first:
+      213: -6385321161774216869
+    second: newGem_Genso_42
+  - first:
+      213: 5854599338012734624
+    second: newGem_Genso_43
+  - first:
+      213: -1284404023555350929
+    second: newGem_Genso_44
+  - first:
+      213: 7463170711227205169
+    second: newGem_Genso_45
+  - first:
+      213: 3313255127431366620
+    second: newGem_Genso_46
+  - first:
+      213: -2520075175862719966
+    second: newGem_Genso_47
+  - first:
+      213: -1090544012832192698
+    second: newGem_Genso_48
+  - first:
+      213: 5737813834418560232
+    second: newGem_Genso_49
+  - first:
+      213: -6484860045687516048
+    second: newGem_Genso_50
+  - first:
+      213: 1575386606079629616
+    second: newGem_Genso_51
+  - first:
+      213: -594554106225148939
+    second: newGem_Genso_52
+  - first:
+      213: -4740558050159105259
+    second: newGem_Genso_53
+  - first:
+      213: 4464988498867932524
+    second: newGem_Genso_54
+  - first:
+      213: 6091635860553452944
+    second: newGem_Genso_55
+  - first:
+      213: 7092522452595543402
+    second: newGem_Genso_56
+  - first:
+      213: -1102979729196797786
+    second: newGem_Genso_57
+  - first:
+      213: -4417006058117881415
+    second: newGem_Genso_58
+  - first:
+      213: 4051124686912198292
+    second: newGem_Genso_59
+  - first:
+      213: -9091464752368369200
+    second: newGem_Genso_60
+  - first:
+      213: 292949950928378190
+    second: newGem_Genso_61
+  - first:
+      213: -4045261859529188391
+    second: newGem_Genso_62
+  - first:
+      213: 3632462656497607631
+    second: newGem_Genso_63
+  - first:
+      213: 6442386574309862077
+    second: newGem_Genso_64
+  - first:
+      213: 2878841507558306997
+    second: newGem_Genso_65
+  - first:
+      213: -9049727840001678827
+    second: newGem_Genso_66
+  - first:
+      213: -8123323714950540336
+    second: newGem_Genso_67
+  - first:
+      213: 1816168659692770297
+    second: newGem_Genso_68
+  - first:
+      213: -4584764234917725477
+    second: newGem_Genso_69
+  - first:
+      213: 3786535311623371602
+    second: newGem_Genso_70
+  - first:
+      213: -508017427040712943
+    second: newGem_Genso_71
+  - first:
+      213: -3777535176793351177
+    second: newGem_Genso_72
+  - first:
+      213: 2093389487893146172
+    second: newGem_Genso_73
+  - first:
+      213: 2986873633945321471
+    second: newGem_Genso_74
+  - first:
+      213: 7695248469749278706
+    second: newGem_Genso_75
+  - first:
+      213: 1365777458828950481
+    second: newGem_Genso_76
+  - first:
+      213: -1160758206449425084
+    second: newGem_Genso_77
+  - first:
+      213: 5381311770027082576
+    second: newGem_Genso_78
+  - first:
+      213: -5513682692215357830
+    second: newGem_Genso_79
+  - first:
+      213: -6257856181117826844
+    second: newGem_Genso_80
+  - first:
+      213: 4674060612976811427
+    second: newGem_Genso_81
+  - first:
+      213: -118790822316392960
+    second: newGem_Genso_82
+  - first:
+      213: -2805971251971837595
+    second: newGem_Genso_83
+  - first:
+      213: -4113207172460077529
+    second: newGem_Genso_84
+  - first:
+      213: -1851411601005193967
+    second: newGem_Genso_85
+  - first:
+      213: -7438491820759297686
+    second: newGem_Genso_86
+  - first:
+      213: -3657712481751238395
+    second: newGem_Genso_87
+  - first:
+      213: -6595356236672268720
+    second: newGem_Genso_88
+  - first:
+      213: -8193268367011217942
+    second: newGem_Genso_89
+  - first:
+      213: 5074415073172852077
+    second: newGem_Genso_90
+  - first:
+      213: 271460577445674887
+    second: newGem_Genso_91
+  - first:
+      213: 2270926068178766400
+    second: newGem_Genso_92
+  - first:
+      213: 8679439603782871500
+    second: newGem_Genso_93
+  - first:
+      213: 7820388435923633645
+    second: newGem_Genso_94
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -108,6 +378,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -115,10 +398,10 @@ TextureImporter:
       name: Metallic
       rect:
         serializedVersion: 2
-        x: 32
-        y: 142
-        width: 84
-        height: 82
+        x: 0
+        y: 0
+        width: 434
+        height: 724
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -127,8 +410,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cd5cd9e35b47c3180800000000000000
-      internalID: -9134297622425778724
+      spriteID: 5d1d869fec70c9fb0800000000000000
+      internalID: -4639824930569399851
       vertices: []
       indices: 
       edges: []
@@ -137,10 +420,10 @@ TextureImporter:
       name: Aqueous
       rect:
         serializedVersion: 2
-        x: 152
-        y: 142
-        width: 81
-        height: 80
+        x: 434
+        y: 0
+        width: 434
+        height: 724
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -149,8 +432,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8408738a617b11ec0800000000000000
-      internalID: -3597893319352942520
+      spriteID: e98ebdc934a52a1b0800000000000000
+      internalID: -5646851736328214370
       vertices: []
       indices: 
       edges: []
@@ -159,10 +442,10 @@ TextureImporter:
       name: Botanical
       rect:
         serializedVersion: 2
-        x: 269
-        y: 142
-        width: 83
-        height: 81
+        x: 868
+        y: 0
+        width: 434
+        height: 724
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -171,8 +454,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 32c12de1cf603d670800000000000000
-      internalID: 8562194996480056355
+      spriteID: 1fdd8611597a36c90800000000000000
+      internalID: -7177709122414387727
       vertices: []
       indices: 
       edges: []
@@ -181,10 +464,10 @@ TextureImporter:
       name: Thermal
       rect:
         serializedVersion: 2
-        x: 390
-        y: 142
-        width: 80
-        height: 80
+        x: 1302
+        y: 0
+        width: 434
+        height: 724
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,8 +476,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 686ac3d290fc1ae60800000000000000
-      internalID: 7971880453743093382
+      spriteID: 3c687a059fb6919d0800000000000000
+      internalID: -2803090574517238077
       vertices: []
       indices: 
       edges: []
@@ -203,10 +486,10 @@ TextureImporter:
       name: Telluric
       rect:
         serializedVersion: 2
-        x: 509
-        y: 142
-        width: 80
-        height: 80
+        x: 1736
+        y: 0
+        width: 434
+        height: 724
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -215,8 +498,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1a9a1996aa6e1e840800000000000000
-      internalID: 5251732260080691617
+      spriteID: bfea2ed70f57bfde0800000000000000
+      internalID: -1298314391801647365
       vertices: []
       indices: 
       edges: []
@@ -225,7 +508,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 17daf6bd2ce9dee46a396683c286c673
+    spriteID: e8325522a4138164586581d5bd175f2a
     internalID: 0
     vertices: []
     indices: 
@@ -233,13 +516,15 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":1.0},"gridSpriteSize":{"x":434.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Telluric: 5251732260080691617
-      Thermal: 7971880453743093382
-      Metallic: -9134297622425778724
-      Aqueous: -3597893319352942520
-      Botanical: 8562194996480056355
+      Aqueous: -5646851736328214370
+      Botanical: -7177709122414387727
+      Metallic: -4639824930569399851
+      Telluric: -1298314391801647365
+      Thermal: -2803090574517238077
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
