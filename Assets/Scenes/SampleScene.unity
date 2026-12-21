@@ -194,6 +194,92 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5454444}
   m_CullTransparentMesh: 1
+--- !u!1 &13249417
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 13249418}
+  - component: {fileID: 13249420}
+  - component: {fileID: 13249419}
+  m_Layer: 5
+  m_Name: CurMark
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &13249418
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 13249417}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1902508883}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -9, y: -3}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &13249419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 13249417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b2c4e9518c6d8b4b8f2279212269927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MarkInCore
+  markUIPrefab: {fileID: 3419553929113613211, guid: b6cfc1ac0c8fc784d8b6e0b101c87f02, type: 3}
+  elementMarkContainer: {fileID: 1431163582}
+  elementIconPairs:
+  - element: 2
+    icon: {fileID: -3597893319352942520, guid: ea9cdac70536acb4ab69d6d18c99319d, type: 3}
+  - element: 1
+    icon: {fileID: 8562194996480056355, guid: ea9cdac70536acb4ab69d6d18c99319d, type: 3}
+  - element: 0
+    icon: {fileID: -9134297622425778724, guid: ea9cdac70536acb4ab69d6d18c99319d, type: 3}
+  - element: 4
+    icon: {fileID: 5251732260080691617, guid: ea9cdac70536acb4ab69d6d18c99319d, type: 3}
+  - element: 3
+    icon: {fileID: 7971880453743093382, guid: ea9cdac70536acb4ab69d6d18c99319d, type: 3}
+--- !u!114 &13249420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 13249417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GridLayoutGroup
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 0
+    m_Bottom: 0
+  m_ChildAlignment: 2
+  m_StartCorner: 1
+  m_StartAxis: 1
+  m_CellSize: {x: 100, y: 100}
+  m_Spacing: {x: -77.6, y: 0}
+  m_Constraint: 0
+  m_ConstraintCount: 2
 --- !u!1 &30551232
 GameObject:
   m_ObjectHideFlags: 0
@@ -2573,6 +2659,82 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 565124442}
   m_CullTransparentMesh: 1
+--- !u!1 &566606100
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 566606101}
+  - component: {fileID: 566606103}
+  - component: {fileID: 566606104}
+  m_Layer: 5
+  m_Name: CurMark
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &566606101
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 566606100}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 698085743}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -9, y: 3}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &566606103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 566606100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a8695521f0d02e499659fee002a26c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GridLayoutGroup
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 0
+    m_Bottom: 0
+  m_ChildAlignment: 2
+  m_StartCorner: 1
+  m_StartAxis: 1
+  m_CellSize: {x: 100, y: 100}
+  m_Spacing: {x: -77.6, y: 0}
+  m_Constraint: 0
+  m_ConstraintCount: 2
+--- !u!114 &566606104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 566606100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b2c4e9518c6d8b4b8f2279212269927, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CurMarkStackUI
+  markUIPrefab: {fileID: 3419553929113613211, guid: b6cfc1ac0c8fc784d8b6e0b101c87f02, type: 3}
+  elementMarkContainer: {fileID: 865251452}
+  elementIconPairs: []
 --- !u!1 &579079079
 GameObject:
   m_ObjectHideFlags: 0
@@ -3255,6 +3417,7 @@ RectTransform:
   - {fileID: 1879457671}
   - {fileID: 2012883881}
   - {fileID: 1772092337}
+  - {fileID: 566606101}
   m_Father: {fileID: 1007015844}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -8978,6 +9141,14 @@ MonoBehaviour:
   energies:
   - element: 0
     amount: 0
+  - element: 1
+    amount: 0
+  - element: 2
+    amount: 0
+  - element: 3
+    amount: 0
+  - element: 4
+    amount: 0
 --- !u!4 &1804084302
 Transform:
   m_ObjectHideFlags: 0
@@ -9238,6 +9409,7 @@ RectTransform:
   - {fileID: 77641793}
   - {fileID: 1074519582}
   - {fileID: 5454445}
+  - {fileID: 13249418}
   m_Father: {fileID: 617473374}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}

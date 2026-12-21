@@ -86,7 +86,7 @@ public class BoardManager : MonoBehaviour
                 new Vector3(screenPosition.x, screenPosition.y, 0f)
             );
 
-            Vector2 mousePoint = new Vector2(
+            Vector2 mousePoint = new(
                 mouseWorldPosition.x,
                 mouseWorldPosition.y
             );
@@ -95,9 +95,7 @@ public class BoardManager : MonoBehaviour
 
             if (hit == null) return;
 
-            GemView gem = hit.GetComponent<GemView>();
-
-            if (gem == null) return;
+            if (!hit.TryGetComponent<GemView>(out var gem)) return;
 
             SelectGem(gem);
         }

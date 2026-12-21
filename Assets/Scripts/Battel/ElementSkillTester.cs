@@ -144,7 +144,7 @@ public class ElementSkillTester : MonoBehaviour
 
         if (!spentSuccessfully)
         {
-            Debug.Log($"Không đủ {skill.element} EC để dùng {skill.skillName}.");
+            //Debug.Log($"Không đủ {skill.element} EC để dùng {skill.skillName}.");
             return;
         }
 
